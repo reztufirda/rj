@@ -1,0 +1,110 @@
+{
+  "manifest": {
+    "filePurpose": "GameManifest"
+  },
+  "assets": [
+    {
+      "path": "fonts",
+      "type": "font",
+      "files": ["scorefont"]
+    },
+    {
+      "path": "spines",
+      "type": "spine",
+      "files": [
+        "HTP_MinimalHand",
+        "Bird",
+        "Board",
+        "Crab",
+        "Hit",
+        "HTP_MinimalHand",
+        "Mnoznik",
+        "NewMnoznik",
+        "Rocks",
+        "Shark",
+        "Shell",
+        "SurferCat",
+        "Turtle"
+      ]
+    },
+    {
+      "path": "textures",
+      "type": "png",
+      "files": [
+        "BG",
+        "BM_Logo",
+        "Btn_Continue",
+        "Btn_Pause",
+        "Btn_Play",
+        "Btn_SoundOff",
+        "Btn_SoundOn",
+        "Clouds_Layer01",
+        "Clouds_Layer02",
+        "Fala",
+        "DebugHelper_1",
+        "GameOverPanel",
+        "GameTitle",
+        "HighscoreBigIcon",
+        "HighscoreIcon",
+        "Island_Obstacle",
+        "NeedLandscape",
+        "NeedPortrait",
+        "Pas_Jasnoniebieski",
+        "PauseCurtain",
+        "PauseIcon",
+        "Plaza",
+        "RotateBG",
+        "ScoreIcon",
+        "ScorePanel",
+        "TimerIcon",
+        "TopBG",
+        "TryAgain",
+        "ViewHelper",
+        "Wyspa_Back_01",
+        "Wyspa_Back_02",
+        "Wyspa_Back_03",
+        "Wyspa_Back_04",
+        "Wyspa_Back_05",
+        "Wyspa_Front_01",
+        "Wyspa_Front_02",
+        "Wyspa_Front_03",
+        "Wyspa_Front_04",
+        "Wyspa_Front_05",
+        "Wyspa_Srodek_01",
+        "Wyspa_Srodek_02",
+        "Wyspa_Srodek_03",
+        "Wyspa_Srodek_04",
+        "Wyspa_Srodek_05",
+        "Wyspa_Srodek_06",
+        "Zarowa",
+        "ZaslonkaFade"
+      ]
+    },
+    {
+      "path": "audio",
+      "type": "audio",
+      "files": [
+        "Beach_ambience_loop",
+        "Board_Enter",
+        "ChangeLane_1",
+        "ChangeLane_2",
+        "ChangeLane_3",
+        "ChangeLane_4",
+        "ChangeLane_5",
+        "ChangeLane_6",
+        "CollectShell",
+        "collision",
+        "Island_Enter",
+        "Krok_1",
+        "Krok_2",
+        "GameMusic",
+        "tap"
+      ]
+    },
+    {
+      "path": "txt",
+      "type": "text",
+      "files": ["Levels"]
+    }
+  ]
+}

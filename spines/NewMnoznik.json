@@ -1,0 +1,32 @@
+{
+  "skeleton": {
+    "hash": "E9fkV/3I0FS8I0DKzP+O2nPyMw8",
+    "spine": "3.8.99",
+    "x": -81,
+    "y": -58,
+    "width": 163,
+    "height": 117
+  },
+  "bones": [{ "name": "root" }],
+  "slots": [{ "name": "Razy", "bone": "root", "attachment": "m3" }],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "Razy": {
+          "m1": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m2": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m3": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m4": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m5": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m6": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m7": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m8": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m9": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 },
+          "m10": { "x": 0.5, "y": 0.5, "width": 163, "height": 117 }
+        }
+      }
+    }
+  ],
+  "animations": { "animation": {} }
+}

@@ -1,0 +1,48 @@
+
+Shark.png
+size: 254,89
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FalaPrzod_01
+  rotate: false
+  xy: 96, 45
+  size: 74, 42
+  orig: 74, 42
+  offset: 0, 0
+  index: -1
+FalaPrzod_02
+  rotate: true
+  xy: 172, 61
+  size: 26, 36
+  orig: 26, 36
+  offset: 0, 0
+  index: -1
+FalaPrzod_03
+  rotate: true
+  xy: 217, 13
+  size: 74, 35
+  orig: 74, 35
+  offset: 0, 0
+  index: -1
+FalaTyl_01
+  rotate: false
+  xy: 96, 20
+  size: 119, 23
+  orig: 119, 23
+  offset: 0, 0
+  index: -1
+FalaTyl_02
+  rotate: false
+  xy: 96, 3
+  size: 114, 15
+  orig: 114, 15
+  offset: 0, 0
+  index: -1
+SharkFin
+  rotate: true
+  xy: 2, 2
+  size: 85, 92
+  orig: 85, 92
+  offset: 0, 0
+  index: -1

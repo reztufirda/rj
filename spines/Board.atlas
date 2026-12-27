@@ -1,0 +1,167 @@
+
+Board.png
+size: 277,811
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Deska1
+  rotate: false
+  xy: 2, 262
+  size: 140, 63
+  orig: 140, 63
+  offset: 0, 0
+  index: -1
+Deska2
+  rotate: false
+  xy: 2, 197
+  size: 140, 63
+  orig: 140, 63
+  offset: 0, 0
+  index: -1
+Deska3
+  rotate: false
+  xy: 2, 132
+  size: 140, 63
+  orig: 140, 63
+  offset: 0, 0
+  index: -1
+Deska4
+  rotate: true
+  xy: 144, 37
+  size: 140, 63
+  orig: 140, 63
+  offset: 0, 0
+  index: -1
+Deska5
+  rotate: false
+  xy: 2, 67
+  size: 140, 63
+  orig: 140, 63
+  offset: 0, 0
+  index: -1
+Deska6
+  rotate: false
+  xy: 2, 2
+  size: 140, 63
+  orig: 140, 63
+  offset: 0, 0
+  index: -1
+FalaPrzod_01
+  rotate: false
+  xy: 195, 456
+  size: 74, 42
+  orig: 74, 42
+  offset: 0, 0
+  index: -1
+FalaPrzod_02
+  rotate: false
+  xy: 167, 463
+  size: 26, 36
+  orig: 26, 36
+  offset: 0, 0
+  index: -1
+FalaPrzod_03
+  rotate: true
+  xy: 158, 387
+  size: 74, 35
+  orig: 74, 35
+  offset: 0, 0
+  index: -1
+FalaTyl_01
+  rotate: false
+  xy: 151, 362
+  size: 119, 23
+  orig: 119, 23
+  offset: 0, 0
+  index: -1
+FalaTyl_02
+  rotate: true
+  xy: 181, 501
+  size: 114, 15
+  orig: 114, 15
+  offset: 0, 0
+  index: -1
+Splash_01
+  rotate: true
+  xy: 235, 671
+  size: 76, 38
+  orig: 76, 38
+  offset: 0, 0
+  index: -1
+Splash_02
+  rotate: false
+  xy: 151, 317
+  size: 92, 43
+  orig: 92, 43
+  offset: 0, 0
+  index: -1
+Splash_03
+  rotate: true
+  xy: 144, 179
+  size: 136, 68
+  orig: 136, 68
+  offset: 0, 0
+  index: -1
+Splash_04
+  rotate: false
+  xy: 2, 327
+  size: 147, 68
+  orig: 147, 68
+  offset: 0, 0
+  index: -1
+Splash_05
+  rotate: false
+  xy: 2, 397
+  size: 154, 68
+  orig: 154, 68
+  offset: 0, 0
+  index: -1
+Splash_06
+  rotate: false
+  xy: 2, 467
+  size: 163, 70
+  orig: 163, 70
+  offset: 0, 0
+  index: -1
+Splash_F07
+  rotate: true
+  xy: 203, 500
+  size: 169, 72
+  orig: 169, 72
+  offset: 0, 0
+  index: -1
+Splash_F08
+  rotate: false
+  xy: 2, 539
+  size: 177, 76
+  orig: 177, 76
+  offset: 0, 0
+  index: -1
+Splash_F09
+  rotate: false
+  xy: 2, 617
+  size: 199, 64
+  orig: 199, 64
+  offset: 0, 0
+  index: -1
+Splash_F10
+  rotate: false
+  xy: 2, 683
+  size: 231, 64
+  orig: 231, 64
+  offset: 0, 0
+  index: -1
+Splash_F11
+  rotate: false
+  xy: 2, 749
+  size: 272, 60
+  orig: 272, 60
+  offset: 0, 0
+  index: -1
+Splash_F12
+  rotate: true
+  xy: 214, 20
+  size: 295, 45
+  orig: 295, 45
+  offset: 0, 0
+  index: -1

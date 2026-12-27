@@ -1,0 +1,76 @@
+
+NewMnoznik.png
+size: 1064,81
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+m1
+  rotate: false
+  xy: 978, 5
+  size: 84, 74
+  orig: 163, 117
+  offset: 12, 23
+  index: -1
+m10
+  rotate: false
+  xy: 2, 4
+  size: 141, 75
+  orig: 163, 117
+  offset: 12, 23
+  index: -1
+m2
+  rotate: false
+  xy: 776, 5
+  size: 99, 74
+  orig: 163, 117
+  offset: 12, 23
+  index: -1
+m3
+  rotate: false
+  xy: 570, 2
+  size: 101, 77
+  orig: 163, 117
+  offset: 12, 21
+  index: -1
+m4
+  rotate: false
+  xy: 466, 5
+  size: 102, 74
+  orig: 163, 117
+  offset: 12, 24
+  index: -1
+m5
+  rotate: false
+  xy: 673, 4
+  size: 101, 75
+  orig: 163, 117
+  offset: 12, 19
+  index: -1
+m6
+  rotate: false
+  xy: 145, 3
+  size: 107, 76
+  orig: 163, 117
+  offset: 12, 22
+  index: -1
+m7
+  rotate: false
+  xy: 877, 6
+  size: 99, 73
+  orig: 163, 117
+  offset: 12, 24
+  index: -1
+m8
+  rotate: false
+  xy: 360, 5
+  size: 104, 74
+  orig: 163, 117
+  offset: 12, 20
+  index: -1
+m9
+  rotate: false
+  xy: 254, 5
+  size: 104, 74
+  orig: 163, 117
+  offset: 12, 24
+  index: -1

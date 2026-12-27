@@ -1,0 +1,253 @@
+{
+  "skeleton": {
+    "hash": "ZqWDoRmfH7N1Ac6tKo1RaI6lvLg",
+    "spine": "3.8.99",
+    "x": -39.12,
+    "y": -12.14,
+    "width": 98.59,
+    "height": 66.88
+  },
+  "bones": [
+    { "name": "root" },
+    {
+      "name": "bone",
+      "parent": "root",
+      "length": 38.12,
+      "rotation": 13.26,
+      "x": -14.23,
+      "y": 7.71
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 34.25,
+      "rotation": 49.58,
+      "x": 38.12
+    },
+    {
+      "name": "bone3",
+      "parent": "bone",
+      "length": 22.04,
+      "rotation": -76.08,
+      "x": 21.11,
+      "y": 2.92
+    },
+    {
+      "name": "bone4",
+      "parent": "bone",
+      "length": 19.46,
+      "rotation": -42.62,
+      "x": 33.65,
+      "y": -2.76
+    },
+    {
+      "name": "bone5",
+      "parent": "bone",
+      "length": 20.46,
+      "rotation": -156.69,
+      "x": -2.9,
+      "y": 5.04
+    },
+    {
+      "name": "bone6",
+      "parent": "bone",
+      "length": 25.97,
+      "rotation": 90.91,
+      "x": 13.62,
+      "y": 10.4
+    },
+    {
+      "name": "bone7",
+      "parent": "root",
+      "length": 52.47,
+      "rotation": 0.29,
+      "x": -16.35,
+      "y": 1.08
+    }
+  ],
+  "slots": [
+    { "name": "Shadow", "bone": "bone7", "attachment": "Shadow" },
+    { "name": "Pletwa1", "bone": "bone4", "attachment": "Pletwa1" },
+    { "name": "Brzuch", "bone": "bone", "attachment": "Brzuch" },
+    { "name": "Pletwa2", "bone": "bone3", "attachment": "Pletwa2" },
+    { "name": "Pletwa4", "bone": "bone5", "attachment": "Pletwa4" },
+    { "name": "Skorupa", "bone": "bone6", "attachment": "Skorupa" },
+    { "name": "Head", "bone": "bone2", "attachment": "Head" }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "Brzuch": {
+          "Brzuch": {
+            "x": 13.42,
+            "y": 1.04,
+            "rotation": -13.26,
+            "width": 63,
+            "height": 25
+          }
+        },
+        "Head": {
+          "Head": {
+            "x": 19.25,
+            "y": -3.17,
+            "rotation": -62.84,
+            "width": 50,
+            "height": 45
+          }
+        },
+        "Pletwa1": {
+          "Pletwa1": {
+            "x": 11.38,
+            "y": -0.11,
+            "rotation": 80.7,
+            "width": 15,
+            "height": 30
+          }
+        },
+        "Pletwa2": {
+          "Pletwa2": {
+            "x": 12.1,
+            "y": -0.02,
+            "rotation": 88.84,
+            "width": 15,
+            "height": 30
+          }
+        },
+        "Pletwa4": {
+          "Pletwa4": {
+            "x": 10.46,
+            "y": -0.87,
+            "rotation": 143.43,
+            "width": 24,
+            "height": 16
+          }
+        },
+        "Shadow": {
+          "Shadow": {
+            "x": 25.7,
+            "y": -1.97,
+            "rotation": -0.29,
+            "width": 96,
+            "height": 16
+          }
+        },
+        "Skorupa": {
+          "Skorupa": {
+            "x": 11.52,
+            "y": -2.46,
+            "rotation": -104.18,
+            "width": 64,
+            "height": 44
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "Idle": {
+      "bones": {
+        "root": {
+          "rotate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone": {
+          "rotate": [
+            {},
+            { "time": 0.4333, "angle": -2.14 },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone2": {
+          "rotate": [
+            {},
+            { "time": 0.4333, "angle": -8.11 },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone3": {
+          "rotate": [{}, { "time": 0.4333, "angle": 14.8 }, { "time": 0.8333 }],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone4": {
+          "rotate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            {},
+            { "time": 0.4333, "x": -6.08, "y": 4.8 },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone5": {
+          "rotate": [
+            {},
+            { "time": 0.4333, "angle": 15.92 },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone6": {
+          "rotate": [
+            {},
+            { "time": 0.4333, "angle": -5.08 },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        },
+        "bone7": {
+          "rotate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "translate": [
+            { "curve": "stepped" },
+            { "time": 0.4333, "curve": "stepped" },
+            { "time": 0.8333 }
+          ],
+          "scale": [{ "curve": "stepped" }, { "time": 0.8333 }]
+        }
+      }
+    }
+  }
+}

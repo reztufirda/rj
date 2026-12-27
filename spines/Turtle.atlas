@@ -1,0 +1,55 @@
+
+Turtle.png
+size: 164,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Brzuch
+  rotate: false
+  xy: 95, 45
+  size: 63, 25
+  orig: 63, 25
+  offset: 0, 0
+  index: -1
+Head
+  rotate: true
+  xy: 48, 20
+  size: 50, 45
+  orig: 50, 45
+  offset: 0, 0
+  index: -1
+Pletwa1
+  rotate: true
+  xy: 95, 28
+  size: 15, 30
+  orig: 15, 30
+  offset: 0, 0
+  index: -1
+Pletwa2
+  rotate: true
+  xy: 127, 28
+  size: 15, 30
+  orig: 15, 30
+  offset: 0, 0
+  index: -1
+Pletwa4
+  rotate: true
+  xy: 146, 2
+  size: 24, 16
+  orig: 24, 16
+  offset: 0, 0
+  index: -1
+Shadow
+  rotate: false
+  xy: 48, 2
+  size: 96, 16
+  orig: 96, 16
+  offset: 0, 0
+  index: -1
+Skorupa
+  rotate: true
+  xy: 2, 6
+  size: 64, 44
+  orig: 64, 44
+  offset: 0, 0
+  index: -1

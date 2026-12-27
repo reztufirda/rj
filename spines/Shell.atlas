@@ -1,0 +1,20 @@
+
+Shell.png
+size: 101,73
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shell
+  rotate: false
+  xy: 2, 2
+  size: 76, 69
+  orig: 76, 69
+  offset: 0, 0
+  index: -1
+Shell_Shadow
+  rotate: true
+  xy: 80, 16
+  size: 55, 19
+  orig: 55, 19
+  offset: 0, 0
+  index: -1
